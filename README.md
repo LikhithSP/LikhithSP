@@ -27,7 +27,12 @@
   <table>
     <tr>
       <td><img src="https://github-readme-streak-stats.herokuapp.com/?user=LikhithSP&theme=windows-dark&background=151b23&text=4493f8&dates=4493f8&labels=4493f8&stroke=4493f8&ring=4493f8&fire=4493f8&border_radius=13" alt="LikhithSP's Github stats" /></td>
-      <td><img height="195px" alt="LikhithSP's Github Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=LikhithSP&bg_color=151b23&title_color=4493f8&text_color=4493f8&icon_color=4493f8&layout=compact&border_radius=13" /></td>
+      <td><img
+  height="165"
+  src="https://github-stats-extended.vercel.app/api?username=LikhithSP&show_icons=true&theme=github_dark&bg_color=151b23&title_color=E6D98A&text_color=4493f8&icon_color=8ccef9&border_color=4493f8&border_radius=13&hide_border=false&include_all_commits=true"
+  alt="LikhithSP GitHub Stats"
+/>
+</td>
     </tr>
   </table>
 </div>
